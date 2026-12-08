@@ -17,6 +17,7 @@ timezone: UTC
 
 navbar-links:
   About: "/about/"
+  Journey: "https://nsierraj.github.io/journey/"
   Games: "/games/"
   Tags: "/tags/"
 
